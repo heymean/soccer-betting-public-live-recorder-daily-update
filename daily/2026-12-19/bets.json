@@ -12,7 +12,7 @@
       "handicap_main": -0.25,
       "odds": 1.81,
       "kickoff_estimated": "2026-12-19 01:30:00",
-      "kickoff_source": "result",
+      "kickoff_source": "signal_estimated",
       "bet_msg_id": "<tencent_9C1C7C10C61C6B9219F6ECAF9307AC3E7105@qq.com>",
       "bet_recv_time": "2026-12-19 01:32:00",
       "raw_line": "德乙 | 纽伦堡 vs 奥斯纳布吕克 | 赔率 1.81 | 上半场 · 客队 | 盘口 -0.25"
@@ -27,7 +27,7 @@
       "handicap_main": 0.0,
       "odds": 2.12,
       "kickoff_estimated": "2026-12-19 01:30:00",
-      "kickoff_source": "result",
+      "kickoff_source": "signal_estimated",
       "bet_msg_id": "<tencent_9C1C7C10C61C6B9219F6ECAF9307AC3E7105@qq.com>",
       "bet_recv_time": "2026-12-19 01:32:00",
       "raw_line": "意甲 | 弗洛西诺内 vs 拉齐奥 | 赔率 2.12 | 上半场 · 主队 | 盘口 0"
@@ -42,7 +42,7 @@
       "handicap_main": -1.0,
       "odds": 2.03,
       "kickoff_estimated": "2026-12-19 03:30:00",
-      "kickoff_source": "result",
+      "kickoff_source": "signal_estimated",
       "bet_msg_id": "<tencent_11B74C46C386FE45F0D0D5078E4B0E1E980A@qq.com>",
       "bet_recv_time": "2026-12-19 03:31:49",
       "raw_line": "德甲 | 拜仁慕尼黑 vs 云达不来梅 | 赔率 2.03 | 上半场 · 主队 | 盘口 -1"
@@ -57,7 +57,7 @@
       "handicap_main": -0.25,
       "odds": 2.17,
       "kickoff_estimated": "2026-12-19 04:00:00",
-      "kickoff_source": "result",
+      "kickoff_source": "signal_estimated",
       "bet_msg_id": "<tencent_47FFEE79D4EA4BC62F06E3CCC7262F60A909@qq.com>",
       "bet_recv_time": "2026-12-19 04:01:52",
       "raw_line": "英冠 | 西布罗姆维奇 vs 谢菲尔德联 | 赔率 2.17 | 上半场 · 主队 | 盘口 -0.25"
@@ -72,7 +72,7 @@
       "handicap_main": -0.25,
       "odds": 1.66,
       "kickoff_estimated": "2026-12-19 23:15:00",
-      "kickoff_source": "result",
+      "kickoff_source": "signal_estimated",
       "bet_msg_id": "<tencent_300E936BB0237FE23CD8F560E34083C8E608@qq.com>",
       "bet_recv_time": "2026-12-19 23:16:57",
       "raw_line": "西甲 | 巴伦西亚 vs 西班牙人 | 赔率 1.66 | 上半场 · 客队 | 盘口 -0.25"
