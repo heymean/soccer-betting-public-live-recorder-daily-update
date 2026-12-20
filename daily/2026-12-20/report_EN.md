@@ -1,0 +1,31 @@
+# 2026-12-20 Daily Report
+
+> Auto-generated. Data sourced from original signal and result emails.
+
+## Summary
+
+- Bets: **6** | Settled: **0**
+- Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
+- Win rate **0.0%** (win units 0.0 / total units 0.0)
+- Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
+
+> Units: win/lose = 1 unit, half-win/half-lose = 0.5 unit. Win rate = win units / total units, push excluded.
+
+## Details
+
+| Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 00:00 | 土超 | 加拉塔萨雷 vs 阿拉尼亚 | 上半场·客队 -0.75 | 2.00 | - | - | Not settled | - |
+| 2026-12-20 01:30 | 英超 | 利物浦 vs 托特纳姆热刺 | 上半场·主队 -0.25 | 1.93 | - | - | Not settled | - |
+| 2026-12-20 01:30 | 德甲 | 莱比锡红牛 vs 多特蒙德 | 上半场·主队 -0.25 | 1.97 | - | - | Not settled | - |
+| 2026-12-20 01:30 | 西甲 | 奥萨苏纳 vs 比利亚雷亚尔 | 上半场·客队 +0.25 | 2.10 | - | - | Not settled | - |
+| 2026-12-20 03:45 | 意甲 | 罗马 vs 尤文图斯 | 上半场·客队 -0.25 | 1.72 | - | - | Not settled | - |
+| 2026-12-20 04:00 | 西甲 | 巴塞罗那 vs 皇家社会 | 上半场·客队 -1.25 | 1.74 | - | - | Not settled | - |
+
+---
+
+Raw data:
+- [bets.json](bets.json) — original bet signals
+- [results.json](results.json) — original settled results
+
+Back: [Home](../../README_EN.md) · [中文](report.md)
