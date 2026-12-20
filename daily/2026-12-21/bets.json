@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 2,
+  "count": 4,
   "signals": [
     {
       "match_key": "德甲|柏林联合|霍芬海姆|away",
@@ -31,6 +31,36 @@
       "bet_msg_id": "<tencent_AEE1A08639DEA433ACD71F058F50BDC6B806@qq.com>",
       "bet_recv_time": "2026-12-21 01:01:40",
       "raw_line": "意甲 | 热那亚 vs 乌迪内斯 | 赔率 1.64 | 上半场 · 客队 | 盘口 -0.25"
+    },
+    {
+      "match_key": "西甲|阿拉维斯|埃尔切|home",
+      "league": "西甲",
+      "home": "阿拉维斯",
+      "away": "埃尔切",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.88,
+      "kickoff_estimated": "2026-12-21 01:30:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_84636081FF687850EA11C7B307B9CC092609@qq.com>",
+      "bet_recv_time": "2026-12-21 01:31:44",
+      "raw_line": "西甲 | 阿拉维斯 vs 埃尔切 | 赔率 1.88 | 上半场 · 主队 | 盘口 -0.25"
+    },
+    {
+      "match_key": "西甲|赫塔费|莱万特|home",
+      "league": "西甲",
+      "home": "赫塔费",
+      "away": "莱万特",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": 0.0,
+      "odds": 1.7,
+      "kickoff_estimated": "2026-12-21 01:30:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_84636081FF687850EA11C7B307B9CC092609@qq.com>",
+      "bet_recv_time": "2026-12-21 01:31:44",
+      "raw_line": "西甲 | 赫塔费 vs 莱万特 | 赔率 1.70 | 上半场 · 主队 | 盘口 0"
     }
   ]
 }
