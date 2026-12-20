@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 1,
+  "count": 2,
   "signals": [
     {
       "match_key": "德甲|柏林联合|霍芬海姆|away",
@@ -16,6 +16,21 @@
       "bet_msg_id": "<tencent_94605BFEB8798AEA13C64B07B3CD1F26E909@qq.com>",
       "bet_recv_time": "2026-12-21 00:31:58",
       "raw_line": "德甲 | 柏林联合 vs 霍芬海姆 | 赔率 1.82 | 上半场 · 客队 | 盘口 +0.25"
+    },
+    {
+      "match_key": "意甲|热那亚|乌迪内斯|away",
+      "league": "意甲",
+      "home": "热那亚",
+      "away": "乌迪内斯",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": -0.25,
+      "odds": 1.64,
+      "kickoff_estimated": "2026-12-21 01:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_AEE1A08639DEA433ACD71F058F50BDC6B806@qq.com>",
+      "bet_recv_time": "2026-12-21 01:01:40",
+      "raw_line": "意甲 | 热那亚 vs 乌迪内斯 | 赔率 1.64 | 上半场 · 客队 | 盘口 -0.25"
     }
   ]
 }

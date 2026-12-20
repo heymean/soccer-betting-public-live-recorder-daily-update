@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-20 22:25:06",
+    "last_update": "2026-12-20 22:35:05",
     "default_stake": null,
-    "total_bets": 202,
+    "total_bets": 203,
     "total_settled": 145,
     "total_stake": 14500.0,
     "total_profit": -224.0,
@@ -5508,6 +5508,25 @@
         "msg_id": "<tencent_94605BFEB8798AEA13C64B07B3CD1F26E909@qq.com>",
         "recv_time": "2026-12-21 00:31:58",
         "raw_line": "德甲 | 柏林联合 vs 霍芬海姆 | 赔率 1.82 | 上半场 · 客队 | 盘口 +0.25"
+      },
+      "result": null
+    },
+    "意甲|热那亚|乌迪内斯|away": {
+      "match_key": "意甲|热那亚|乌迪内斯|away",
+      "match_date": "2026-12-21",
+      "league": "意甲",
+      "home": "热那亚",
+      "away": "乌迪内斯",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": -0.25,
+      "odds": 1.64,
+      "kickoff_time": "2026-12-21 01:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_AEE1A08639DEA433ACD71F058F50BDC6B806@qq.com>",
+        "recv_time": "2026-12-21 01:01:40",
+        "raw_line": "意甲 | 热那亚 vs 乌迪内斯 | 赔率 1.64 | 上半场 · 客队 | 盘口 -0.25"
       },
       "result": null
     }
