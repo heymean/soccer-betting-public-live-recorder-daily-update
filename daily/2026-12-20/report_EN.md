@@ -4,7 +4,7 @@
 
 ## Summary
 
-- Bets: **13** | Settled: **0**
+- Bets: **14** | Settled: **0**
 - Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
 - Win rate **0.0%** (win units 0.0 / total units 0.0)
 - Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
@@ -28,6 +28,7 @@
 | 2026-12-20 22:00 | 意甲 | 都灵 vs 卡利亚里 | 上半场·客队 -0.25 | 1.74 | - | - | Not settled | - |
 | 2026-12-20 22:30 | 苏超 | 格拉斯哥流浪者 vs 哈茨 | 上半场·主队 -0.50 | 1.98 | - | - | Not settled | - |
 | 2026-12-20 22:30 | 德甲 | 弗赖堡 vs 斯图加特 | 上半场·客队 -0.25 | 1.70 | - | - | Not settled | - |
+| 2026-12-20 23:15 | 西甲 | 维戈塞尔塔 vs 马德里竞技 | 上半场·客队 +0.25 | 2.06 | - | - | Not settled | - |
 
 ---
 

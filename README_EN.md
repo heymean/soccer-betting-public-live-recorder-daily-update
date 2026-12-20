@@ -6,13 +6,13 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-20 20:45:07**
+> Last update: **2026-12-20 20:55:06**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
-| Total bets | 200 |
+| Total bets | 201 |
 | Settled | 145 |
 | Win matches (win + half win) | 68 |
 | Lose matches (lose + half lose) | 70 |
@@ -33,7 +33,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2026-12-20 | 13 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
+| 2026-12-20 | 14 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
 | 2026-12-19 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |
 | 2026-12-13 | 3 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-13/report_EN.md) · [中文](daily/2026-12-13/report.md) |
@@ -61,6 +61,7 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-20 23:15 | 西甲 | 维戈塞尔塔 vs 马德里竞技 | 上半场·客队 +0.25 | 2.06 | - | - | Not settled | - |
 | 2026-12-20 22:30 | 苏超 | 格拉斯哥流浪者 vs 哈茨 | 上半场·主队 -0.50 | 1.98 | - | - | Not settled | - |
 | 2026-12-20 22:30 | 德甲 | 弗赖堡 vs 斯图加特 | 上半场·客队 -0.25 | 1.70 | - | - | Not settled | - |
 | 2026-12-20 22:00 | 英超 | 布莱顿 vs 伊普斯维奇 | 上半场·主队 -0.75 | 2.01 | - | - | Not settled | - |
@@ -90,13 +91,12 @@ every update immutable through Git history.
 | 2026-12-13 03:45 | 法甲 | 昂热 vs 斯特拉斯堡 | 上半场·客队 +0.25 | 1.97 | - | - | Not settled | - |
 | 2026-12-13 00:15 | 法甲 | 巴黎圣日尔曼 vs 巴黎FC | 上半场·客队 -0.25 | 2.07 | - | - | Not settled | - |
 | 2026-11-23 07:00 | 墨超 | 瓜达拉哈拉 vs 蓝十字 | 上半场·客队 0 | 2.15 | - | - | Not settled | - |
-| 2026-11-23 04:00 | 西甲 | 赫塔费 vs 马德里竞技 | 上半场·客队 +0.25 | 1.74 | - | - | Not settled | - |
 
 ## 📅 All Records
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2026-12-20 | 13 | 0 | +0.00 | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
+| 2026-12-20 | 14 | 0 | +0.00 | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
 | 2026-12-19 | 5 | 0 | +0.00 | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | +0.00 | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |
 | 2026-12-13 | 3 | 0 | +0.00 | [EN](daily/2026-12-13/report_EN.md) · [中文](daily/2026-12-13/report.md) |
