@@ -4,7 +4,7 @@
 
 ## Summary
 
-- Bets: **6** | Settled: **0**
+- Bets: **7** | Settled: **0**
 - Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
 - Win rate **0.0%** (win units 0.0 / total units 0.0)
 - Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
@@ -21,6 +21,7 @@
 | 2026-12-20 01:30 | 西甲 | 奥萨苏纳 vs 比利亚雷亚尔 | 上半场·客队 +0.25 | 2.10 | - | - | Not settled | - |
 | 2026-12-20 03:45 | 意甲 | 罗马 vs 尤文图斯 | 上半场·客队 -0.25 | 1.72 | - | - | Not settled | - |
 | 2026-12-20 04:00 | 西甲 | 巴塞罗那 vs 皇家社会 | 上半场·客队 -1.25 | 1.74 | - | - | Not settled | - |
+| 2026-12-20 19:30 | 意甲 | 佛罗伦萨 vs 博洛尼亚 | 上半场·主队 -0.25 | 2.07 | - | - | Not settled | - |
 
 ---
 
