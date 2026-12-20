@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "count": 1,
+  "signals": [
+    {
+      "match_key": "德甲|柏林联合|霍芬海姆|away",
+      "league": "德甲",
+      "home": "柏林联合",
+      "away": "霍芬海姆",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.82,
+      "kickoff_estimated": "2026-12-21 00:30:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_94605BFEB8798AEA13C64B07B3CD1F26E909@qq.com>",
+      "bet_recv_time": "2026-12-21 00:31:58",
+      "raw_line": "德甲 | 柏林联合 vs 霍芬海姆 | 赔率 1.82 | 上半场 · 客队 | 盘口 +0.25"
+    }
+  ]
+}

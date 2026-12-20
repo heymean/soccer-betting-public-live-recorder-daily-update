@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-20 21:55:05",
+    "last_update": "2026-12-20 22:05:05",
     "default_stake": null,
-    "total_bets": 201,
+    "total_bets": 202,
     "total_settled": 145,
     "total_stake": 14500.0,
     "total_profit": -224.0,
@@ -5489,6 +5489,25 @@
         "msg_id": "<tencent_91634CC6C022FE75F1DCD5278FEF0CD69B0A@qq.com>",
         "recv_time": "2026-12-20 23:16:57",
         "raw_line": "西甲 | 维戈塞尔塔 vs 马德里竞技 | 赔率 2.06 | 上半场 · 客队 | 盘口 +0.25"
+      },
+      "result": null
+    },
+    "德甲|柏林联合|霍芬海姆|away": {
+      "match_key": "德甲|柏林联合|霍芬海姆|away",
+      "match_date": "2026-12-21",
+      "league": "德甲",
+      "home": "柏林联合",
+      "away": "霍芬海姆",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.82,
+      "kickoff_time": "2026-12-21 00:30:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_94605BFEB8798AEA13C64B07B3CD1F26E909@qq.com>",
+        "recv_time": "2026-12-21 00:31:58",
+        "raw_line": "德甲 | 柏林联合 vs 霍芬海姆 | 赔率 1.82 | 上半场 · 客队 | 盘口 +0.25"
       },
       "result": null
     }
