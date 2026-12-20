@@ -6,13 +6,13 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-21 00:25:05**
+> Last update: **2026-12-21 00:35:06**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
-| Total bets | 206 |
+| Total bets | 207 |
 | Settled | 145 |
 | Win matches (win + half win) | 68 |
 | Lose matches (lose + half lose) | 70 |
@@ -33,7 +33,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
+| 2026-12-21 | 6 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
 | 2026-12-19 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |
@@ -62,6 +62,7 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-21 03:00 | 荷甲 | PSV埃因霍温 vs 兹沃勒 | 上半场·主队 -1.25 | 1.93 | - | - | Not settled | - |
 | 2026-12-21 02:30 | 德甲 | 沙尔克04 vs 门兴格拉德巴赫 | 上半场·客队 0 | 2.03 | - | - | Not settled | - |
 | 2026-12-21 01:30 | 西甲 | 阿拉维斯 vs 埃尔切 | 上半场·主队 -0.25 | 1.88 | - | - | Not settled | - |
 | 2026-12-21 01:30 | 西甲 | 赫塔费 vs 莱万特 | 上半场·主队 0 | 1.70 | - | - | Not settled | - |
@@ -91,13 +92,12 @@ every update immutable through Git history.
 | 2026-12-14 03:00 | 英超 | 水晶宫 vs 曼彻斯特联 | 上半场·主队 0 | 2.11 | - | - | Not settled | - |
 | 2026-12-14 02:30 | 德甲 | 云达不来梅 vs 勒沃库森 | 上半场·客队 +0.25 | 1.90 | - | - | Not settled | - |
 | 2026-12-14 01:30 | 西甲 | 皇家社会 vs 赫塔费 | 上半场·主队 -0.25 | 1.73 | - | - | Not settled | - |
-| 2026-12-14 00:30 | 英超 | 考文垂 vs 阿斯顿维拉 | 上半场·客队 +0.25 | 2.02 | - | - | Not settled | - |
 
 ## 📅 All Records
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2026-12-21 | 5 | 0 | +0.00 | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
+| 2026-12-21 | 6 | 0 | +0.00 | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 0 | +0.00 | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
 | 2026-12-19 | 5 | 0 | +0.00 | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | +0.00 | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |

@@ -4,7 +4,7 @@
 
 ## Summary
 
-- Bets: **5** | Settled: **0**
+- Bets: **6** | Settled: **0**
 - Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
 - Win rate **0.0%** (win units 0.0 / total units 0.0)
 - Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
@@ -20,6 +20,7 @@
 | 2026-12-21 01:30 | 西甲 | 阿拉维斯 vs 埃尔切 | 上半场·主队 -0.25 | 1.88 | - | - | Not settled | - |
 | 2026-12-21 01:30 | 西甲 | 赫塔费 vs 莱万特 | 上半场·主队 0 | 1.70 | - | - | Not settled | - |
 | 2026-12-21 02:30 | 德甲 | 沙尔克04 vs 门兴格拉德巴赫 | 上半场·客队 0 | 2.03 | - | - | Not settled | - |
+| 2026-12-21 03:00 | 荷甲 | PSV埃因霍温 vs 兹沃勒 | 上半场·主队 -1.25 | 1.93 | - | - | Not settled | - |
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 5,
+  "count": 6,
   "signals": [
     {
       "match_key": "德甲|柏林联合|霍芬海姆|away",
@@ -76,6 +76,21 @@
       "bet_msg_id": "<tencent_54D885BF0A1EB27A8BF182414273BE495B07@qq.com>",
       "bet_recv_time": "2026-12-21 02:31:47",
       "raw_line": "德甲 | 沙尔克04 vs 门兴格拉德巴赫 | 赔率 2.03 | 上半场 · 客队 | 盘口 0"
+    },
+    {
+      "match_key": "荷甲|PSV埃因霍温|兹沃勒|home",
+      "league": "荷甲",
+      "home": "PSV埃因霍温",
+      "away": "兹沃勒",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -1.25,
+      "odds": 1.93,
+      "kickoff_estimated": "2026-12-21 03:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_E560EDFE4A79CEEB33C7F706DDCC01268909@qq.com>",
+      "bet_recv_time": "2026-12-21 03:01:49",
+      "raw_line": "荷甲 | PSV埃因霍温 vs 兹沃勒 | 赔率 1.93 | 上半场 · 主队 | 盘口 -1.25"
     }
   ]
 }
