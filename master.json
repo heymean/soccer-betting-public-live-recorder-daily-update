@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-20 18:25:05",
+    "last_update": "2026-12-20 18:35:07",
     "default_stake": null,
-    "total_bets": 194,
+    "total_bets": 195,
     "total_settled": 145,
     "total_stake": 14500.0,
     "total_profit": -224.0,
@@ -5356,6 +5356,25 @@
         "msg_id": "<tencent_617C62520E96E0CF8227A9DE7EBC6F30C605@qq.com>",
         "recv_time": "2026-12-20 19:31:49",
         "raw_line": "意甲 | 佛罗伦萨 vs 博洛尼亚 | 赔率 2.07 | 上半场 · 主队 | 盘口 -0.25"
+      },
+      "result": null
+    },
+    "土超|萨姆松珀|加济安泰普|home": {
+      "match_key": "土超|萨姆松珀|加济安泰普|home",
+      "match_date": "2026-12-20",
+      "league": "土超",
+      "home": "萨姆松珀",
+      "away": "加济安泰普",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.94,
+      "kickoff_time": "2026-12-20 21:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_0E0906A7CCE1264D61C5FEEC781CEBDDC609@qq.com>",
+        "recv_time": "2026-12-20 21:01:52",
+        "raw_line": "土超 | 萨姆松珀 vs 加济安泰普 | 赔率 1.94 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": null
     }
