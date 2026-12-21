@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-22 01:25:05",
+    "last_update": "2026-12-22 01:35:05",
     "default_stake": null,
-    "total_bets": 207,
+    "total_bets": 209,
     "total_settled": 145,
     "total_stake": 14500.0,
     "total_profit": -224.0,
@@ -5603,6 +5603,44 @@
         "msg_id": "<tencent_E560EDFE4A79CEEB33C7F706DDCC01268909@qq.com>",
         "recv_time": "2026-12-21 03:01:49",
         "raw_line": "荷甲 | PSV埃因霍温 vs 兹沃勒 | 赔率 1.93 | 上半场 · 主队 | 盘口 -1.25"
+      },
+      "result": null
+    },
+    "英超|切尔西|阿斯顿维拉|home": {
+      "match_key": "英超|切尔西|阿斯顿维拉|home",
+      "match_date": "2026-12-22",
+      "league": "英超",
+      "home": "切尔西",
+      "away": "阿斯顿维拉",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 2.02,
+      "kickoff_time": "2026-12-22 04:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_35CEFFB9F368D4D78C170D269AB74F2EC10A@qq.com>",
+        "recv_time": "2026-12-22 04:02:00",
+        "raw_line": "英超 | 切尔西 vs 阿斯顿维拉 | 赔率 2.02 | 上半场 · 主队 | 盘口 -0.25"
+      },
+      "result": null
+    },
+    "西甲|毕尔巴鄂竞技|皇家贝蒂斯|home": {
+      "match_key": "西甲|毕尔巴鄂竞技|皇家贝蒂斯|home",
+      "match_date": "2026-12-22",
+      "league": "西甲",
+      "home": "毕尔巴鄂竞技",
+      "away": "皇家贝蒂斯",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.98,
+      "kickoff_time": "2026-12-22 04:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_35CEFFB9F368D4D78C170D269AB74F2EC10A@qq.com>",
+        "recv_time": "2026-12-22 04:02:00",
+        "raw_line": "西甲 | 毕尔巴鄂竞技 vs 皇家贝蒂斯 | 赔率 1.98 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": null
     }
