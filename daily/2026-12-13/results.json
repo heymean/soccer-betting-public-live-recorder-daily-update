@@ -1,5 +1,66 @@
 {
   "date": "2026-12-13",
-  "count": 0,
-  "results": []
+  "count": 3,
+  "results": [
+    {
+      "match_key": "法甲|巴黎圣日尔曼|巴黎FC|away",
+      "kickoff": "2026-12-13 00:15:00",
+      "league": "法甲",
+      "home": "巴黎圣日尔曼",
+      "away": "巴黎FC",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": -0.25,
+      "odds": 2.07,
+      "ht_score": "2-0",
+      "ft_score": "2-0",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_770CCF553DC738C42091F9E16436ACC9DF06@qq.com>",
+      "result_recv_time": "2026-12-14 13:00:06",
+      "raw_line": "2026-12-13 00:15:00 | 法甲 | 巴黎圣日尔曼 vs 巴黎FC | 半亚 | 赔率 2.07 | 半 2-0 全 2-0 | ❌输 | -25.00"
+    },
+    {
+      "match_key": "法甲|昂热|斯特拉斯堡|away",
+      "kickoff": "2026-12-13 03:45:00",
+      "league": "法甲",
+      "home": "昂热",
+      "away": "斯特拉斯堡",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.97,
+      "ht_score": "1-0",
+      "ft_score": "1-0",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_770CCF553DC738C42091F9E16436ACC9DF06@qq.com>",
+      "result_recv_time": "2026-12-14 13:00:06",
+      "raw_line": "2026-12-13 03:45:00 | 法甲 | 昂热 vs 斯特拉斯堡 | 半亚 | 赔率 1.97 | 半 1-0 全 1-0 | ❌输 | -25.00"
+    },
+    {
+      "match_key": "西甲|皇家贝蒂斯|桑坦德竞技|home",
+      "kickoff": "2026-12-13 04:00:00",
+      "league": "西甲",
+      "home": "皇家贝蒂斯",
+      "away": "桑坦德竞技",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.5,
+      "odds": 1.83,
+      "ht_score": "0-1",
+      "ft_score": "1-1",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_770CCF553DC738C42091F9E16436ACC9DF06@qq.com>",
+      "result_recv_time": "2026-12-14 13:00:06",
+      "raw_line": "2026-12-13 04:00:00 | 西甲 | 皇家贝蒂斯 vs 桑坦德竞技 | 半亚 | 赔率 1.83 | 半 0-1 全 1-1 | ❌输 | -25.00"
+    }
+  ]
 }
