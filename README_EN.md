@@ -6,24 +6,24 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-23 13:25:05**
+> Last update: **2026-12-23 13:32:27**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
-| Total bets | 209 |
-| Settled | 145 |
-| Win matches (win + half win) | 68 |
-| Lose matches (lose + half lose) | 70 |
-| Push matches | 7 |
-| Lose units | 58.0 |
-| Win units | 63.0 |
-| Total units (win + lose) | 121.0 |
-| Win rate (win units / total units) | 52.1% |
-| Total stake | 14500.00 |
-| Total P/L | -224.00 |
-| ROI | -1.54% |
+| Total bets | 273 |
+| Settled | 202 |
+| Win matches (win + half win) | 98 |
+| Lose matches (lose + half lose) | 95 |
+| Push matches | 9 |
+| Lose units | 77.5 |
+| Win units | 90.0 |
+| Total units (win + lose) | 167.5 |
+| Win rate (win units / total units) | 53.7% |
+| Total stake | 20200.00 |
+| Total P/L | +303.00 |
+| ROI | +1.50% |
 
 > Matches vs Units: win/lose = 1 unit, **half-win/half-lose = 0.5 unit**, push = 0 unit (stake refunded)
 
@@ -39,6 +39,12 @@ every update immutable through Git history.
 | 2026-12-19 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |
 | 2026-12-13 | 3 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-13/report_EN.md) · [中文](daily/2026-12-13/report.md) |
+| 2026-12-12 | 7 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-12/report_EN.md) · [中文](daily/2026-12-12/report.md) |
+| 2026-12-06 | 8 | 8 | 3.5 / 6.0 | 58.3% | +81.50 | +10.19% | [EN](daily/2026-12-06/report_EN.md) · [中文](daily/2026-12-06/report.md) |
+| 2026-12-05 | 13 | 13 | 6.0 / 11.0 | 54.5% | +25.00 | +1.92% | [EN](daily/2026-12-05/report_EN.md) · [中文](daily/2026-12-05/report.md) |
+| 2026-11-30 | 7 | 7 | 3.0 / 5.5 | 54.5% | +46.00 | +6.57% | [EN](daily/2026-11-30/report_EN.md) · [中文](daily/2026-11-30/report.md) |
+| 2026-11-29 | 17 | 17 | 8.5 / 14.0 | 60.7% | +252.50 | +14.85% | [EN](daily/2026-11-29/report_EN.md) · [中文](daily/2026-11-29/report.md) |
+| 2026-11-28 | 12 | 12 | 6.0 / 10.0 | 60.0% | +122.00 | +10.17% | [EN](daily/2026-11-28/report_EN.md) · [中文](daily/2026-11-28/report.md) |
 | 2026-11-23 | 9 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-11-23/report_EN.md) · [中文](daily/2026-11-23/report.md) |
 | 2026-11-22 | 15 | 7 | 5.0 / 6.0 | 83.3% | +335.00 | +47.86% | [EN](daily/2026-11-22/report_EN.md) · [中文](daily/2026-11-22/report.md) |
 | 2026-11-21 | 20 | 16 | 4.5 / 12.5 | 36.0% | -387.50 | -24.22% | [EN](daily/2026-11-21/report_EN.md) · [中文](daily/2026-11-21/report.md) |
@@ -57,7 +63,6 @@ every update immutable through Git history.
 | 2026-10-31 | 12 | 11 | 4.5 / 9.0 | 50.0% | -45.50 | -4.14% | [EN](daily/2026-10-31/report_EN.md) · [中文](daily/2026-10-31/report.md) |
 | 2026-10-30 | 6 | 4 | 3.0 / 4.0 | 75.0% | +142.00 | +35.50% | [EN](daily/2026-10-30/report_EN.md) · [中文](daily/2026-10-30/report.md) |
 | 2026-10-29 | 1 | 1 | 0.0 / 1.0 | 0.0% | -100.00 | -100.00% | [EN](daily/2026-10-29/report_EN.md) · [中文](daily/2026-10-29/report.md) |
-| 2026-10-28 | 1 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-10-28/report_EN.md) · [中文](daily/2026-10-28/report.md) |
 
 ## 📅 Recent 30 Matches
 
@@ -104,6 +109,12 @@ every update immutable through Git history.
 | 2026-12-19 | 5 | 0 | +0.00 | [EN](daily/2026-12-19/report_EN.md) · [中文](daily/2026-12-19/report.md) |
 | 2026-12-14 | 7 | 0 | +0.00 | [EN](daily/2026-12-14/report_EN.md) · [中文](daily/2026-12-14/report.md) |
 | 2026-12-13 | 3 | 0 | +0.00 | [EN](daily/2026-12-13/report_EN.md) · [中文](daily/2026-12-13/report.md) |
+| 2026-12-12 | 7 | 0 | +0.00 | [EN](daily/2026-12-12/report_EN.md) · [中文](daily/2026-12-12/report.md) |
+| 2026-12-06 | 8 | 8 | +81.50 | [EN](daily/2026-12-06/report_EN.md) · [中文](daily/2026-12-06/report.md) |
+| 2026-12-05 | 13 | 13 | +25.00 | [EN](daily/2026-12-05/report_EN.md) · [中文](daily/2026-12-05/report.md) |
+| 2026-11-30 | 7 | 7 | +46.00 | [EN](daily/2026-11-30/report_EN.md) · [中文](daily/2026-11-30/report.md) |
+| 2026-11-29 | 17 | 17 | +252.50 | [EN](daily/2026-11-29/report_EN.md) · [中文](daily/2026-11-29/report.md) |
+| 2026-11-28 | 12 | 12 | +122.00 | [EN](daily/2026-11-28/report_EN.md) · [中文](daily/2026-11-28/report.md) |
 | 2026-11-23 | 9 | 0 | +0.00 | [EN](daily/2026-11-23/report_EN.md) · [中文](daily/2026-11-23/report.md) |
 | 2026-11-22 | 15 | 7 | +335.00 | [EN](daily/2026-11-22/report_EN.md) · [中文](daily/2026-11-22/report.md) |
 | 2026-11-21 | 20 | 16 | -387.50 | [EN](daily/2026-11-21/report_EN.md) · [中文](daily/2026-11-21/report.md) |
