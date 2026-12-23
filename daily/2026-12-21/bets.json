@@ -12,7 +12,7 @@
       "handicap_main": 0.25,
       "odds": 1.82,
       "kickoff_estimated": "2026-12-21 00:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_94605BFEB8798AEA13C64B07B3CD1F26E909@qq.com>",
       "bet_recv_time": "2026-12-21 00:31:58",
       "raw_line": "德甲 | 柏林联合 vs 霍芬海姆 | 赔率 1.82 | 上半场 · 客队 | 盘口 +0.25"
@@ -27,7 +27,7 @@
       "handicap_main": -0.25,
       "odds": 1.64,
       "kickoff_estimated": "2026-12-21 01:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_AEE1A08639DEA433ACD71F058F50BDC6B806@qq.com>",
       "bet_recv_time": "2026-12-21 01:01:40",
       "raw_line": "意甲 | 热那亚 vs 乌迪内斯 | 赔率 1.64 | 上半场 · 客队 | 盘口 -0.25"
@@ -42,7 +42,7 @@
       "handicap_main": -0.25,
       "odds": 1.88,
       "kickoff_estimated": "2026-12-21 01:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_84636081FF687850EA11C7B307B9CC092609@qq.com>",
       "bet_recv_time": "2026-12-21 01:31:44",
       "raw_line": "西甲 | 阿拉维斯 vs 埃尔切 | 赔率 1.88 | 上半场 · 主队 | 盘口 -0.25"
@@ -57,7 +57,7 @@
       "handicap_main": 0.0,
       "odds": 1.7,
       "kickoff_estimated": "2026-12-21 01:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_84636081FF687850EA11C7B307B9CC092609@qq.com>",
       "bet_recv_time": "2026-12-21 01:31:44",
       "raw_line": "西甲 | 赫塔费 vs 莱万特 | 赔率 1.70 | 上半场 · 主队 | 盘口 0"
@@ -72,7 +72,7 @@
       "handicap_main": 0.0,
       "odds": 2.03,
       "kickoff_estimated": "2026-12-21 02:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_54D885BF0A1EB27A8BF182414273BE495B07@qq.com>",
       "bet_recv_time": "2026-12-21 02:31:47",
       "raw_line": "德甲 | 沙尔克04 vs 门兴格拉德巴赫 | 赔率 2.03 | 上半场 · 客队 | 盘口 0"
@@ -87,7 +87,7 @@
       "handicap_main": -1.25,
       "odds": 1.93,
       "kickoff_estimated": "2026-12-21 03:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_E560EDFE4A79CEEB33C7F706DDCC01268909@qq.com>",
       "bet_recv_time": "2026-12-21 03:01:49",
       "raw_line": "荷甲 | PSV埃因霍温 vs 兹沃勒 | 赔率 1.93 | 上半场 · 主队 | 盘口 -1.25"

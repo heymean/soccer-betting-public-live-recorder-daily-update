@@ -102,7 +102,7 @@
       "handicap_main": -0.25,
       "odds": 2.07,
       "kickoff_estimated": "2026-12-20 19:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_617C62520E96E0CF8227A9DE7EBC6F30C605@qq.com>",
       "bet_recv_time": "2026-12-20 19:31:49",
       "raw_line": "意甲 | 佛罗伦萨 vs 博洛尼亚 | 赔率 2.07 | 上半场 · 主队 | 盘口 -0.25"
@@ -117,7 +117,7 @@
       "handicap_main": -0.25,
       "odds": 1.94,
       "kickoff_estimated": "2026-12-20 21:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_0E0906A7CCE1264D61C5FEEC781CEBDDC609@qq.com>",
       "bet_recv_time": "2026-12-20 21:01:52",
       "raw_line": "土超 | 萨姆松珀 vs 加济安泰普 | 赔率 1.94 | 上半场 · 主队 | 盘口 -0.25"
@@ -132,7 +132,7 @@
       "handicap_main": -0.75,
       "odds": 2.01,
       "kickoff_estimated": "2026-12-20 22:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_D54BFE4A794AEAF5C737061BCC2326616109@qq.com>",
       "bet_recv_time": "2026-12-20 22:02:01",
       "raw_line": "英超 | 布莱顿 vs 伊普斯维奇 | 赔率 2.01 | 上半场 · 主队 | 盘口 -0.75"
@@ -147,7 +147,7 @@
       "handicap_main": 0.0,
       "odds": 2.18,
       "kickoff_estimated": "2026-12-20 22:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_D54BFE4A794AEAF5C737061BCC2326616109@qq.com>",
       "bet_recv_time": "2026-12-20 22:02:01",
       "raw_line": "英超 | 诺丁汉森林 vs 埃弗顿 | 赔率 2.18 | 上半场 · 客队 | 盘口 0"
@@ -162,7 +162,7 @@
       "handicap_main": -0.25,
       "odds": 1.74,
       "kickoff_estimated": "2026-12-20 22:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_D54BFE4A794AEAF5C737061BCC2326616109@qq.com>",
       "bet_recv_time": "2026-12-20 22:02:01",
       "raw_line": "意甲 | 都灵 vs 卡利亚里 | 赔率 1.74 | 上半场 · 客队 | 盘口 -0.25"
@@ -177,7 +177,7 @@
       "handicap_main": -0.5,
       "odds": 1.98,
       "kickoff_estimated": "2026-12-20 22:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_7F86F9C3E40A2CE1DF12CF4DFDD978D2A006@qq.com>",
       "bet_recv_time": "2026-12-20 22:31:54",
       "raw_line": "苏超 | 格拉斯哥流浪者 vs 哈茨 | 赔率 1.98 | 上半场 · 主队 | 盘口 -0.5"
@@ -192,7 +192,7 @@
       "handicap_main": -0.25,
       "odds": 1.7,
       "kickoff_estimated": "2026-12-20 22:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_7F86F9C3E40A2CE1DF12CF4DFDD978D2A006@qq.com>",
       "bet_recv_time": "2026-12-20 22:31:54",
       "raw_line": "德甲 | 弗赖堡 vs 斯图加特 | 赔率 1.70 | 上半场 · 客队 | 盘口 -0.25"
@@ -207,7 +207,7 @@
       "handicap_main": 0.25,
       "odds": 2.06,
       "kickoff_estimated": "2026-12-20 23:15:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_91634CC6C022FE75F1DCD5278FEF0CD69B0A@qq.com>",
       "bet_recv_time": "2026-12-20 23:16:57",
       "raw_line": "西甲 | 维戈塞尔塔 vs 马德里竞技 | 赔率 2.06 | 上半场 · 客队 | 盘口 +0.25"

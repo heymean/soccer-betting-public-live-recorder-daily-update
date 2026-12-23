@@ -98,9 +98,9 @@
       "settle_cn": "✅赢",
       "stake": 100.0,
       "profit": 66.0,
-      "result_msg_id": "<tencent_3460E7FF9279F2EBB5C64907CBCD1327D509@qq.com>",
-      "result_recv_time": "2026-12-20 06:55:15",
-      "raw_line": "2026-12-19 23:15:00 | 西甲 | 巴伦西亚 vs 西班牙人 | 半亚 | 赔率 1.66 | 半 0-2 全 0-2 | ✅赢 | +16.50"
+      "result_msg_id": "<tencent_4A403DC0B8CE20AFF9E9E41C2CF5DF2BCF06@qq.com>",
+      "result_recv_time": "2026-12-20 13:00:06",
+      "raw_line": "2026-12-19 23:15:00 | 西甲 | 巴伦西亚 vs 西班牙人 | 上半场 客队 -0.25 | 赔率 1.66 | 半 0-2 全 0-2 | ✅✅ 全赢 | +66.00"
     }
   ]
 }
