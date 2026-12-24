@@ -147,7 +147,7 @@
       "handicap_main": 0.5,
       "odds": 1.86,
       "kickoff_estimated": "2026-11-14 10:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_D4589C3F6A1EA97AD2F1B6C12E738C490A07@qq.com>",
       "bet_recv_time": "2026-11-14 10:02:13",
       "raw_line": "美洲联 | 瓜地马拉 vs 加拿大 | 赔率 1.86 | 上半场 · 主队 | 盘口 +0.5"

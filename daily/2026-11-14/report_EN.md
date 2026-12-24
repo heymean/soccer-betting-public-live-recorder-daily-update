@@ -4,10 +4,10 @@
 
 ## Summary
 
-- Bets: **10** | Settled: **9**
-- Win **7** matches / **6.0** units | Lose **2** matches / **2.0** units | Push 0 matches
-- Win rate **75.0%** (win units 6.0 / total units 8.0)
-- Total stake **900.00** | P/L **+345.00** | ROI **+38.33%**
+- Bets: **10** | Settled: **10**
+- Win **8** matches / **6.5** units | Lose **2** matches / **2.0** units | Push 0 matches
+- Win rate **76.5%** (win units 6.5 / total units 8.5)
+- Total stake **1000.00** | P/L **+388.00** | ROI **+38.80%**
 
 > Units: win/lose = 1 unit, half-win/half-lose = 0.5 unit. Win rate = win units / total units, push excluded.
 
@@ -24,7 +24,7 @@
 | 2026-11-14 03:45 | 欧国联B | 苏格兰 vs 北马其顿 | 上半场·客队 -0.75 | 2.01 | 0-0 | 2-1 | ✅ Win | +101.00 |
 | 2026-11-14 03:45 | 欧国联D | 安道尔 vs 直布罗陀 | 上半场·客队 -0.25 | 1.86 | 2-0 | 2-0 | ❌ Lose | -100.00 |
 | 2026-11-14 03:45 | 欧国联D | 列支敦士登 vs 阿塞拜疆 | 上半场·客队 +0.75 | 2.01 | 0-1 | 0-1 | 🟢 Half Win | +50.50 |
-| 2026-11-14 10:00 | 美洲联 | 瓜地马拉 vs 加拿大 | 上半场·主队 +0.50 | 1.86 | - | - | Not settled | - |
+| 2026-11-14 10:00 | 美洲联 | 瓜地马拉 vs 加拿大 | 上半场·主队 +0.50 | 1.86 | 2-1 | 4-1 | 🟢 Half Win | +43.00 |
 
 ---
 

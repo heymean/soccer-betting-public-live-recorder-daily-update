@@ -57,7 +57,7 @@
       "handicap_main": 0.0,
       "odds": 1.95,
       "kickoff_estimated": "2026-10-31 02:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_6B7DE9F8DCE0A639E0E40DACD09F3DCF7906@qq.com>",
       "bet_recv_time": "2026-10-31 02:32:00",
       "raw_line": "罗甲 | 布加勒斯特快速 vs 奇克塞雷达 | 赔率 1.95 | 全场 · 双方进球（BTTS）"

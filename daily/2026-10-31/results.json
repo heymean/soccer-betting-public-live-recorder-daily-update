@@ -1,6 +1,6 @@
 {
   "date": "2026-10-31",
-  "count": 11,
+  "count": 12,
   "results": [
     {
       "match_key": "德乙|比勒费尔德|不伦瑞克|home",
@@ -61,6 +61,26 @@
       "result_msg_id": "<tencent_95A6BF3F9EB2FAA4F1EDC1467388C9225807@qq.com>",
       "result_recv_time": "2026-11-01 12:09:20",
       "raw_line": "2026-10-31 02:00:00 | 法甲 | 勒阿弗尔 vs 巴黎圣日尔曼 | 客 | 赔率 1.97 | 半 1-2 全 1-5 | 🟢赢半 | +48.50"
+    },
+    {
+      "match_key": "罗甲|布加勒斯特快速|奇克塞雷达|btts",
+      "kickoff": "2026-10-31 02:30:00",
+      "league": "罗甲",
+      "home": "布加勒斯特快速",
+      "away": "奇克塞雷达",
+      "direction": "btts",
+      "direction_cn": "全场·双方进球",
+      "handicap_main": 0.0,
+      "odds": 1.95,
+      "ht_score": "0-0",
+      "ft_score": "2-0",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "布加勒斯特快速 vs 奇克塞雷达 | 半 0-0 全 2-0 | ❌输"
     },
     {
       "match_key": "德甲|埃尔沃斯堡|美因茨|away",

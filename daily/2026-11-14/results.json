@@ -1,6 +1,6 @@
 {
   "date": "2026-11-14",
-  "count": 9,
+  "count": 10,
   "results": [
     {
       "match_key": "欧国联C|摩尔多瓦|哈萨克斯坦|away",
@@ -181,6 +181,26 @@
       "result_msg_id": "<tencent_DD64B0DD5C78B212F6E3AF9DE7A85E6ABC05@qq.com>",
       "result_recv_time": "2026-11-14 13:03:36",
       "raw_line": "2026-11-14 03:45:00 | 欧国联D | 列支敦士登 vs 阿塞拜疆 | 客 | 赔率 2.01 | 半 0-1 全 0-1 | 🟢赢半 | +50.50"
+    },
+    {
+      "match_key": "美洲联|瓜地马拉|加拿大|home",
+      "kickoff": "2026-11-14 10:00:00",
+      "league": "美洲联",
+      "home": "瓜地马拉",
+      "away": "加拿大",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": 0.5,
+      "odds": 1.86,
+      "ht_score": "2-1",
+      "ft_score": "4-1",
+      "settle": "half_win",
+      "settle_cn": "🟢赢半",
+      "stake": 100.0,
+      "profit": 43.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "瓜地马拉 vs 加拿大 | 半 2-1 全 4-1 | 🟢赢半"
     }
   ]
 }

@@ -1,5 +1,26 @@
 {
   "date": "2026-10-28",
-  "count": 0,
-  "results": []
+  "count": 1,
+  "results": [
+    {
+      "match_key": "亚冠乙|军用电信|首尔FC|btts",
+      "kickoff": "2026-10-28 20:15:00",
+      "league": "亚冠乙",
+      "home": "军用电信",
+      "away": "首尔FC",
+      "direction": "btts",
+      "direction_cn": "全场·双方进球",
+      "handicap_main": 0.0,
+      "odds": 2.0,
+      "ht_score": "0-4",
+      "ft_score": "0-5",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "军用电信 vs 首尔FC | 半 0-4 全 0-5 | ❌输"
+    }
+  ]
 }

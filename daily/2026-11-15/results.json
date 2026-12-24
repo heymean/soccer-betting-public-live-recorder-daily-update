@@ -1,6 +1,6 @@
 {
   "date": "2026-11-15",
-  "count": 10,
+  "count": 11,
   "results": [
     {
       "match_key": "欧国联A|挪威|威尔士|away",
@@ -161,6 +161,26 @@
       "result_msg_id": "<tencent_96DF218F4D7DCEF8F520BEB9CCA4352CF206@qq.com>",
       "result_recv_time": "2026-11-15 11:00:14",
       "raw_line": "2026-11-15 03:45:00 | 欧国联B | 罗马尼亚 vs 波兰 | 客 | 赔率 1.72 | 半 0-0 全 2-1 | 🟡输半 | -50.00"
+    },
+    {
+      "match_key": "美洲联|牙买加|墨西哥|away",
+      "kickoff": "2026-11-15 09:00:00",
+      "league": "美洲联",
+      "home": "牙买加",
+      "away": "墨西哥",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.75,
+      "odds": 2.01,
+      "ht_score": "1-0",
+      "ft_score": "3-2",
+      "settle": "lose",
+      "settle_cn": "❌输",
+      "stake": 100.0,
+      "profit": -100.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "牙买加 vs 墨西哥 | 半 1-0 全 3-2 | ❌输"
     },
     {
       "match_key": "欧国联C|拉脱维亚|亚美尼亚|home",

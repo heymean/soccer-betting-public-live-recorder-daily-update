@@ -1,6 +1,6 @@
 {
   "date": "2026-10-30",
-  "count": 4,
+  "count": 6,
   "results": [
     {
       "match_key": "意甲|弗洛西诺内|莱切|home",
@@ -23,6 +23,26 @@
       "raw_line": "2026-10-30 01:30:00 | 意甲 | 弗洛西诺内 vs 莱切 | 主 | 赔率 1.76 | 半 2-0 全 5-1 | ✅赢 | +76.00"
     },
     {
+      "match_key": "沙职|利雅得胜利|拉斯永恒|btts",
+      "kickoff": "2026-10-30 02:00:00",
+      "league": "沙职",
+      "home": "利雅得胜利",
+      "away": "拉斯永恒",
+      "direction": "btts",
+      "direction_cn": "全场·双方进球",
+      "handicap_main": 0.0,
+      "odds": 1.72,
+      "ht_score": "2-2",
+      "ft_score": "5-3",
+      "settle": "win",
+      "settle_cn": "✅赢",
+      "stake": 100.0,
+      "profit": 72.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "利雅得胜利 vs 拉斯永恒 | 半 2-2 全 5-3 | ✅赢"
+    },
+    {
       "match_key": "英联杯|埃弗顿|纽卡斯尔联|away",
       "kickoff": "2026-10-30 03:45:00",
       "league": "英联杯",
@@ -41,6 +61,26 @@
       "result_msg_id": "<tencent_EEE70DFA9A8B4FE2C0D6FD79F3ACD7BB8D0A@qq.com>",
       "result_recv_time": "2026-10-30 11:00:06",
       "raw_line": "2026-10-30 03:45:00 | 英联杯 | 埃弗顿 vs 纽卡斯尔联 | 客 | 赔率 2.08 | 半 2-0 全 3-1 | ❌输 | -100.00"
+    },
+    {
+      "match_key": "葡联杯|本菲卡|吉维森特|home",
+      "kickoff": "2026-10-30 04:45:00",
+      "league": "葡联杯",
+      "home": "本菲卡",
+      "away": "吉维森特",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.75,
+      "odds": 1.78,
+      "ht_score": "2-0",
+      "ft_score": "4-1",
+      "settle": "win",
+      "settle_cn": "✅赢",
+      "stake": 100.0,
+      "profit": 78.0,
+      "result_msg_id": "<tencent_1900EAF3C6C707E5CC7326C361D9FFA87909@qq.com>",
+      "result_recv_time": "2026-12-24 11:50:39",
+      "raw_line": "本菲卡 vs 吉维森特 | 半 2-0 全 4-1 | ✅赢"
     },
     {
       "match_key": "巴甲|米内罗竞技|克鲁塞罗|away",
