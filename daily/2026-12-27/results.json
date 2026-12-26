@@ -1,5 +1,26 @@
 {
   "date": "2026-12-27",
-  "count": 0,
-  "results": []
+  "count": 1,
+  "results": [
+    {
+      "match_key": "英超|纽卡斯尔联|曼彻斯特城|away",
+      "kickoff": "2026-12-27 04:00:00",
+      "league": "英超",
+      "home": "纽卡斯尔联",
+      "away": "曼彻斯特城",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.98,
+      "ht_score": "1-2",
+      "ft_score": "1-2",
+      "settle": "win",
+      "settle_cn": "✅赢",
+      "stake": 100.0,
+      "profit": 98.0,
+      "result_msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
+      "result_recv_time": "2026-12-27 06:55:10",
+      "raw_line": "2026-12-27 04:00:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场 客队 +0.25 | 赔率 1.98 | 半 1-2 全 1-2 | ✅✅ 全赢 | +98.00"
+    }
+  ]
 }

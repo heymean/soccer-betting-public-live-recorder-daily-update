@@ -4,10 +4,10 @@
 
 ## Summary
 
-- Bets: **1** | Settled: **0**
-- Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
-- Win rate **0.0%** (win units 0.0 / total units 0.0)
-- Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
+- Bets: **1** | Settled: **1**
+- Win **1** matches / **1.0** units | Lose **0** matches / **0.0** units | Push 0 matches
+- Win rate **100.0%** (win units 1.0 / total units 1.0)
+- Total stake **100.00** | P/L **+98.00** | ROI **+98.00%**
 
 > Units: win/lose = 1 unit, half-win/half-lose = 0.5 unit. Win rate = win units / total units, push excluded.
 
@@ -15,7 +15,7 @@
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-27 04:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场·客队 +0.25 | 1.98 | - | - | Not settled | - |
+| 2026-12-27 04:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场·客队 +0.25 | 1.98 | 1-2 | 1-2 | ✅ Win | +98.00 |
 
 ---
 

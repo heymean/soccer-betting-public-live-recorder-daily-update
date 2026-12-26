@@ -6,24 +6,24 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-27 01:35:16**
+> Last update: **2026-12-27 04:35:17**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
 | Total bets | 279 |
-| Settled | 273 |
-| Win matches (win + half win) | 133 |
-| Lose matches (lose + half lose) | 128 |
+| Settled | 279 |
+| Win matches (win + half win) | 137 |
+| Lose matches (lose + half lose) | 130 |
 | Push matches | 12 |
-| Lose units | 107.5 |
-| Win units | 120.5 |
-| Total units (win + lose) | 228.0 |
-| Win rate (win units / total units) | 52.9% |
-| Total stake | 27300.00 |
-| Total P/L | +31.00 |
-| ROI | +0.11% |
+| Lose units | 109.5 |
+| Win units | 124.5 |
+| Total units (win + lose) | 234.0 |
+| Win rate (win units / total units) | 53.2% |
+| Total stake | 27900.00 |
+| Total P/L | +203.00 |
+| ROI | +0.73% |
 
 > Matches vs Units: win/lose = 1 unit, **half-win/half-lose = 0.5 unit**, push = 0 unit (stake refunded)
 
@@ -33,8 +33,8 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 | 1 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
-| 2026-12-26 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
+| 2026-12-27 | 1 | 1 | 1.0 / 1.0 | 100.0% | +98.00 | +98.00% | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
+| 2026-12-26 | 5 | 5 | 3.0 / 5.0 | 60.0% | +74.00 | +14.80% | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | 0.0 / 2.0 | 0.0% | -200.00 | -100.00% | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | 1.5 / 4.0 | 37.5% | -136.00 | -22.67% | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 14 | 8.5 / 13.0 | 65.4% | +377.50 | +26.96% | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
@@ -68,12 +68,12 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-27 04:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场·客队 +0.25 | 1.98 | - | - | Not settled | - |
-| 2026-12-26 23:00 | 英冠 | 加的夫城 vs 米尔沃尔 | 上半场·主队 -0.25 | 1.98 | - | - | Not settled | - |
-| 2026-12-26 23:00 | 英超 | 托特纳姆热刺 vs 伯恩茅斯 | 上半场·主队 0 | 1.65 | - | - | Not settled | - |
-| 2026-12-26 23:00 | 英超 | 富勒姆 vs 布莱顿 | 上半场·客队 +0.25 | 1.92 | - | - | Not settled | - |
-| 2026-12-26 23:00 | 英超 | 埃弗顿 vs 桑德兰 | 上半场·主队 -0.25 | 1.95 | - | - | Not settled | - |
-| 2026-12-26 20:30 | 英超 | 阿斯顿维拉 vs 利兹联 | 上半场·主队 -0.25 | 2.17 | - | - | Not settled | - |
+| 2026-12-27 04:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场·客队 +0.25 | 1.98 | 1-2 | 1-2 | ✅ Win | +98.00 |
+| 2026-12-26 23:00 | 英冠 | 加的夫城 vs 米尔沃尔 | 上半场·主队 -0.25 | 1.98 | 0-1 | 0-1 | ❌ Lose | -100.00 |
+| 2026-12-26 23:00 | 英超 | 托特纳姆热刺 vs 伯恩茅斯 | 上半场·主队 0 | 1.65 | 1-0 | 1-0 | ✅ Win | +65.00 |
+| 2026-12-26 23:00 | 英超 | 富勒姆 vs 布莱顿 | 上半场·客队 +0.25 | 1.92 | 0-1 | 0-4 | ✅ Win | +92.00 |
+| 2026-12-26 23:00 | 英超 | 埃弗顿 vs 桑德兰 | 上半场·主队 -0.25 | 1.95 | 0-1 | 0-2 | ❌ Lose | -100.00 |
+| 2026-12-26 20:30 | 英超 | 阿斯顿维拉 vs 利兹联 | 上半场·主队 -0.25 | 2.17 | 2-0 | 2-0 | ✅ Win | +117.00 |
 | 2026-12-22 04:00 | 英超 | 切尔西 vs 阿斯顿维拉 | 上半场·主队 -0.25 | 2.02 | 0-2 | 0-2 | ❌ Lose | -100.00 |
 | 2026-12-22 04:00 | 西甲 | 毕尔巴鄂竞技 vs 皇家贝蒂斯 | 上半场·主队 -0.25 | 1.98 | 0-1 | 2-1 | ❌ Lose | -100.00 |
 | 2026-12-21 03:00 | 荷甲 | PSV埃因霍温 vs 兹沃勒 | 上半场·主队 -1.25 | 1.93 | 0-0 | 1-0 | ❌ Lose | -100.00 |
@@ -103,8 +103,8 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2026-12-27 | 1 | 0 | +0.00 | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
-| 2026-12-26 | 5 | 0 | +0.00 | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
+| 2026-12-27 | 1 | 1 | +98.00 | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
+| 2026-12-26 | 5 | 5 | +74.00 | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | -200.00 | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | -136.00 | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 14 | +377.50 | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |

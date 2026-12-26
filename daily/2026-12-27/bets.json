@@ -12,7 +12,7 @@
       "handicap_main": 0.25,
       "odds": 1.98,
       "kickoff_estimated": "2026-12-27 04:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_BDF706D1CD85270B60BBFEEE7930EBC1C609@qq.com>",
       "bet_recv_time": "2026-12-27 04:01:56",
       "raw_line": "英超 | 纽卡斯尔联 vs 曼彻斯特城 | 赔率 1.98 | 上半场 · 客队 | 盘口 +0.25"

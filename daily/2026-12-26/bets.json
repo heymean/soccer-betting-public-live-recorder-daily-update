@@ -12,7 +12,7 @@
       "handicap_main": -0.25,
       "odds": 2.17,
       "kickoff_estimated": "2026-12-26 20:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_7DBD0775CC3B27D560DDFF8278EEEA7DC609@qq.com>",
       "bet_recv_time": "2026-12-26 20:32:01",
       "raw_line": "英超 | 阿斯顿维拉 vs 利兹联 | 赔率 2.17 | 上半场 · 主队 | 盘口 -0.25"
@@ -27,7 +27,7 @@
       "handicap_main": -0.25,
       "odds": 1.98,
       "kickoff_estimated": "2026-12-26 23:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_824B4EAAC30EFCE1F060D6578DD70C56990A@qq.com>",
       "bet_recv_time": "2026-12-26 23:01:45",
       "raw_line": "英冠 | 加的夫城 vs 米尔沃尔 | 赔率 1.98 | 上半场 · 主队 | 盘口 -0.25"
@@ -42,7 +42,7 @@
       "handicap_main": 0.0,
       "odds": 1.65,
       "kickoff_estimated": "2026-12-26 23:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
       "bet_recv_time": "2026-12-26 23:02:13",
       "raw_line": "英超 | 托特纳姆热刺 vs 伯恩茅斯 | 赔率 1.65 | 上半场 · 主队 | 盘口 0"
@@ -57,7 +57,7 @@
       "handicap_main": 0.25,
       "odds": 1.92,
       "kickoff_estimated": "2026-12-26 23:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
       "bet_recv_time": "2026-12-26 23:02:13",
       "raw_line": "英超 | 富勒姆 vs 布莱顿 | 赔率 1.92 | 上半场 · 客队 | 盘口 +0.25"
@@ -72,7 +72,7 @@
       "handicap_main": -0.25,
       "odds": 1.95,
       "kickoff_estimated": "2026-12-26 23:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
       "bet_recv_time": "2026-12-26 23:02:13",
       "raw_line": "英超 | 埃弗顿 vs 桑德兰 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"
