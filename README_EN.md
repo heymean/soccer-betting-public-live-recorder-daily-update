@@ -6,13 +6,13 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-26 18:05:15**
+> Last update: **2026-12-26 20:35:15**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
-| Total bets | 274 |
+| Total bets | 278 |
 | Settled | 273 |
 | Win matches (win + half win) | 133 |
 | Lose matches (lose + half lose) | 128 |
@@ -33,7 +33,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 | 1 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
+| 2026-12-26 | 5 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | 0.0 / 2.0 | 0.0% | -200.00 | -100.00% | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | 1.5 / 4.0 | 37.5% | -136.00 | -22.67% | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 14 | 8.5 / 13.0 | 65.4% | +377.50 | +26.96% | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |
@@ -68,6 +68,10 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-26 23:00 | 英冠 | 加的夫城 vs 米尔沃尔 | 上半场·主队 -0.25 | 1.98 | - | - | Not settled | - |
+| 2026-12-26 23:00 | 英超 | 托特纳姆热刺 vs 伯恩茅斯 | 上半场·主队 0 | 1.65 | - | - | Not settled | - |
+| 2026-12-26 23:00 | 英超 | 富勒姆 vs 布莱顿 | 上半场·客队 +0.25 | 1.92 | - | - | Not settled | - |
+| 2026-12-26 23:00 | 英超 | 埃弗顿 vs 桑德兰 | 上半场·主队 -0.25 | 1.95 | - | - | Not settled | - |
 | 2026-12-26 20:30 | 英超 | 阿斯顿维拉 vs 利兹联 | 上半场·主队 -0.25 | 2.17 | - | - | Not settled | - |
 | 2026-12-22 04:00 | 英超 | 切尔西 vs 阿斯顿维拉 | 上半场·主队 -0.25 | 2.02 | 0-2 | 0-2 | ❌ Lose | -100.00 |
 | 2026-12-22 04:00 | 西甲 | 毕尔巴鄂竞技 vs 皇家贝蒂斯 | 上半场·主队 -0.25 | 1.98 | 0-1 | 2-1 | ❌ Lose | -100.00 |
@@ -94,16 +98,12 @@ every update immutable through Git history.
 | 2026-12-19 23:15 | 西甲 | 巴伦西亚 vs 西班牙人 | 上半场·客队 -0.25 | 1.66 | 0-2 | 0-2 | ✅ Win | +66.00 |
 | 2026-12-19 04:00 | 英冠 | 西布罗姆维奇 vs 谢菲尔德联 | 上半场·主队 -0.25 | 2.17 | 1-0 | 2-0 | ✅ Win | +117.00 |
 | 2026-12-19 03:30 | 德甲 | 拜仁慕尼黑 vs 云达不来梅 | 上半场·主队 -1.00 | 2.03 | 1-0 | 2-0 | ⚪ Push | +0.00 |
-| 2026-12-19 01:30 | 德乙 | 纽伦堡 vs 奥斯纳布吕克 | 上半场·客队 -0.25 | 1.81 | 1-0 | 2-2 | ❌ Lose | -100.00 |
-| 2026-12-19 01:30 | 意甲 | 弗洛西诺内 vs 拉齐奥 | 上半场·主队 0 | 2.12 | 0-2 | 2-6 | ❌ Lose | -100.00 |
-| 2026-12-14 04:00 | 西甲 | 皇家马德里 vs 奥萨苏纳 | 上半场·客队 -1.25 | 1.75 | 1-0 | 5-0 | 🟢 Half Win | +37.50 |
-| 2026-12-14 03:00 | 荷甲 | 阿贾克斯 vs 坎布尔 | 上半场·主队 -0.75 | 1.79 | 1-0 | 2-1 | 🟢 Half Win | +39.50 |
 
 ## 📅 All Records
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2026-12-26 | 1 | 0 | +0.00 | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
+| 2026-12-26 | 5 | 0 | +0.00 | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | -200.00 | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | -136.00 | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
 | 2026-12-20 | 14 | 14 | +377.50 | [EN](daily/2026-12-20/report_EN.md) · [中文](daily/2026-12-20/report.md) |

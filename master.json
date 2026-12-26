@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-26 18:05:15",
+    "last_update": "2026-12-26 20:35:15",
     "default_stake": null,
-    "total_bets": 274,
+    "total_bets": 278,
     "total_settled": 273,
     "total_stake": 27300.0,
     "total_profit": 31.0,
@@ -8906,6 +8906,82 @@
         "msg_id": "<tencent_7DBD0775CC3B27D560DDFF8278EEEA7DC609@qq.com>",
         "recv_time": "2026-12-26 20:32:01",
         "raw_line": "英超 | 阿斯顿维拉 vs 利兹联 | 赔率 2.17 | 上半场 · 主队 | 盘口 -0.25"
+      },
+      "result": null
+    },
+    "英冠|加的夫城|米尔沃尔|home": {
+      "match_key": "英冠|加的夫城|米尔沃尔|home",
+      "match_date": "2026-12-26",
+      "league": "英冠",
+      "home": "加的夫城",
+      "away": "米尔沃尔",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.98,
+      "kickoff_time": "2026-12-26 23:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_824B4EAAC30EFCE1F060D6578DD70C56990A@qq.com>",
+        "recv_time": "2026-12-26 23:01:45",
+        "raw_line": "英冠 | 加的夫城 vs 米尔沃尔 | 赔率 1.98 | 上半场 · 主队 | 盘口 -0.25"
+      },
+      "result": null
+    },
+    "英超|托特纳姆热刺|伯恩茅斯|home": {
+      "match_key": "英超|托特纳姆热刺|伯恩茅斯|home",
+      "match_date": "2026-12-26",
+      "league": "英超",
+      "home": "托特纳姆热刺",
+      "away": "伯恩茅斯",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": 0.0,
+      "odds": 1.65,
+      "kickoff_time": "2026-12-26 23:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
+        "recv_time": "2026-12-26 23:02:13",
+        "raw_line": "英超 | 托特纳姆热刺 vs 伯恩茅斯 | 赔率 1.65 | 上半场 · 主队 | 盘口 0"
+      },
+      "result": null
+    },
+    "英超|富勒姆|布莱顿|away": {
+      "match_key": "英超|富勒姆|布莱顿|away",
+      "match_date": "2026-12-26",
+      "league": "英超",
+      "home": "富勒姆",
+      "away": "布莱顿",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.92,
+      "kickoff_time": "2026-12-26 23:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
+        "recv_time": "2026-12-26 23:02:13",
+        "raw_line": "英超 | 富勒姆 vs 布莱顿 | 赔率 1.92 | 上半场 · 客队 | 盘口 +0.25"
+      },
+      "result": null
+    },
+    "英超|埃弗顿|桑德兰|home": {
+      "match_key": "英超|埃弗顿|桑德兰|home",
+      "match_date": "2026-12-26",
+      "league": "英超",
+      "home": "埃弗顿",
+      "away": "桑德兰",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.95,
+      "kickoff_time": "2026-12-26 23:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_A6EC2F9BC7A15E751C6770CFFC69D218D605@qq.com>",
+        "recv_time": "2026-12-26 23:02:13",
+        "raw_line": "英超 | 埃弗顿 vs 桑德兰 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": null
     }
