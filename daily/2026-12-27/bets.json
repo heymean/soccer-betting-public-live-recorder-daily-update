@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "count": 1,
+  "count": 2,
   "signals": [
     {
       "match_key": "英超|纽卡斯尔联|曼彻斯特城|away",
@@ -16,6 +16,21 @@
       "bet_msg_id": "<tencent_BDF706D1CD85270B60BBFEEE7930EBC1C609@qq.com>",
       "bet_recv_time": "2026-12-27 04:01:56",
       "raw_line": "英超 | 纽卡斯尔联 vs 曼彻斯特城 | 赔率 1.98 | 上半场 · 客队 | 盘口 +0.25"
+    },
+    {
+      "match_key": "英超|考文垂|切尔西|away",
+      "league": "英超",
+      "home": "考文垂",
+      "away": "切尔西",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.5,
+      "odds": 2.05,
+      "kickoff_estimated": "2026-12-27 22:00:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_8393CCB0487F6A3CA8F51BE345830DE63308@qq.com>",
+      "bet_recv_time": "2026-12-27 22:01:50",
+      "raw_line": "英超 | 考文垂 vs 切尔西 | 赔率 2.05 | 上半场 · 客队 | 盘口 +0.5"
     }
   ]
 }
