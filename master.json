@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2026-12-27 04:35:17",
+    "last_update": "2026-12-27 10:35:17",
     "default_stake": null,
     "total_bets": 279,
     "total_settled": 279,
@@ -8908,8 +8908,8 @@
         "raw_line": "英超 | 阿斯顿维拉 vs 利兹联 | 赔率 2.17 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-26 20:30:00 | 英超 | 阿斯顿维拉 vs 利兹联 | 上半场 主队 -0.25 | 赔率 2.17 | 半 2-0 全 2-0 | ✅✅ 全赢 | +117.00",
         "ht_score": [
           2,
@@ -8943,8 +8943,8 @@
         "raw_line": "英冠 | 加的夫城 vs 米尔沃尔 | 赔率 1.98 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-26 23:00:00 | 英冠 | 加的夫城 vs 米尔沃尔 | 上半场 主队 -0.25 | 赔率 1.98 | 半 0-1 全 0-1 | ❌❌ 全输 | -100.00",
         "ht_score": [
           0,
@@ -8978,8 +8978,8 @@
         "raw_line": "英超 | 托特纳姆热刺 vs 伯恩茅斯 | 赔率 1.65 | 上半场 · 主队 | 盘口 0"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-26 23:00:00 | 英超 | 托特纳姆热刺 vs 伯恩茅斯 | 上半场 主队 平手 | 赔率 1.65 | 半 1-0 全 1-0 | ✅✅ 全赢 | +65.00",
         "ht_score": [
           1,
@@ -9013,8 +9013,8 @@
         "raw_line": "英超 | 富勒姆 vs 布莱顿 | 赔率 1.92 | 上半场 · 客队 | 盘口 +0.25"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-26 23:00:00 | 英超 | 富勒姆 vs 布莱顿 | 上半场 客队 +0.25 | 赔率 1.92 | 半 0-1 全 0-4 | ✅✅ 全赢 | +92.00",
         "ht_score": [
           0,
@@ -9048,8 +9048,8 @@
         "raw_line": "英超 | 埃弗顿 vs 桑德兰 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-26 23:00:00 | 英超 | 埃弗顿 vs 桑德兰 | 上半场 主队 -0.25 | 赔率 1.95 | 半 0-1 全 0-2 | ❌❌ 全输 | -100.00",
         "ht_score": [
           0,
@@ -9083,8 +9083,8 @@
         "raw_line": "英超 | 纽卡斯尔联 vs 曼彻斯特城 | 赔率 1.98 | 上半场 · 客队 | 盘口 +0.25"
       },
       "result": {
-        "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
-        "recv_time": "2026-12-27 06:55:10",
+        "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+        "recv_time": "2026-12-27 13:00:06",
         "raw_line": "2026-12-27 04:00:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场 客队 +0.25 | 赔率 1.98 | 半 1-2 全 1-2 | ✅✅ 全赢 | +98.00",
         "ht_score": [
           1,
@@ -9684,6 +9684,16 @@
     {
       "msg_id": "<tencent_4AFEEA71C65506C5CD33262D60C9FE287809@qq.com>",
       "recv_time": "2026-12-27 06:55:10",
+      "period": null,
+      "settle_time": null,
+      "parsed_count": 6,
+      "accepted_count": 6,
+      "dropped_orphans": 0,
+      "kind": "daily_report"
+    },
+    {
+      "msg_id": "<tencent_59AA5E7D5C6B30DFDC78721576E9AF94A705@qq.com>",
+      "recv_time": "2026-12-27 13:00:06",
       "period": null,
       "settle_time": null,
       "parsed_count": 6,
