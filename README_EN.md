@@ -6,13 +6,13 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2026-12-27 19:35:16**
+> Last update: **2026-12-27 21:05:17**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
-| Total bets | 280 |
+| Total bets | 281 |
 | Settled | 279 |
 | Win matches (win + half win) | 137 |
 | Lose matches (lose + half lose) | 130 |
@@ -33,7 +33,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 | 2 | 1 | 1.0 / 1.0 | 100.0% | +98.00 | +98.00% | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
+| 2026-12-27 | 3 | 1 | 1.0 / 1.0 | 100.0% | +98.00 | +98.00% | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
 | 2026-12-26 | 5 | 5 | 3.0 / 5.0 | 60.0% | +74.00 | +14.80% | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | 0.0 / 2.0 | 0.0% | -200.00 | -100.00% | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | 1.5 / 4.0 | 37.5% | -136.00 | -22.67% | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
@@ -68,6 +68,7 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-27 23:30 | 葡超 | 圣克拉拉 vs 阿马多拉 | 上半场·主队 -0.25 | 2.02 | - | - | Not settled | - |
 | 2026-12-27 22:00 | 英超 | 考文垂 vs 切尔西 | 上半场·客队 +0.50 | 2.05 | - | - | Not settled | - |
 | 2026-12-27 04:00 | 英超 | 纽卡斯尔联 vs 曼彻斯特城 | 上半场·客队 +0.25 | 1.98 | 1-2 | 1-2 | ✅ Win | +98.00 |
 | 2026-12-26 23:00 | 英冠 | 加的夫城 vs 米尔沃尔 | 上半场·主队 -0.25 | 1.98 | 0-1 | 0-1 | ❌ Lose | -100.00 |
@@ -97,13 +98,12 @@ every update immutable through Git history.
 | 2026-12-20 01:30 | 德甲 | 莱比锡红牛 vs 多特蒙德 | 上半场·主队 -0.25 | 1.97 | 1-0 | 2-0 | ✅ Win | +97.00 |
 | 2026-12-20 01:30 | 西甲 | 奥萨苏纳 vs 比利亚雷亚尔 | 上半场·客队 +0.25 | 2.10 | 1-3 | 1-3 | ✅ Win | +110.00 |
 | 2026-12-20 00:00 | 土超 | 加拉塔萨雷 vs 阿拉尼亚 | 上半场·客队 -0.75 | 2.00 | 1-0 | 1-1 | 🟡 Half Lose | -50.00 |
-| 2026-12-19 23:15 | 西甲 | 巴伦西亚 vs 西班牙人 | 上半场·客队 -0.25 | 1.66 | 0-2 | 0-2 | ✅ Win | +66.00 |
 
 ## 📅 All Records
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2026-12-27 | 2 | 1 | +98.00 | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
+| 2026-12-27 | 3 | 1 | +98.00 | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
 | 2026-12-26 | 5 | 5 | +74.00 | [EN](daily/2026-12-26/report_EN.md) · [中文](daily/2026-12-26/report.md) |
 | 2026-12-22 | 2 | 2 | -200.00 | [EN](daily/2026-12-22/report_EN.md) · [中文](daily/2026-12-22/report.md) |
 | 2026-12-21 | 6 | 6 | -136.00 | [EN](daily/2026-12-21/report_EN.md) · [中文](daily/2026-12-21/report.md) |
