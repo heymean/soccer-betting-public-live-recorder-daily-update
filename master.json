@@ -1,22 +1,22 @@
 {
   "meta": {
-    "last_update": "2026-12-30 01:55:15",
+    "last_update": "2026-12-30 04:35:14",
     "default_stake": null,
     "total_bets": 283,
-    "total_settled": 281,
-    "total_stake": 28100.0,
-    "total_profit": 410.0,
-    "roi": 1.46,
+    "total_settled": 283,
+    "total_stake": 28300.0,
+    "total_profit": 260.0,
+    "roi": 0.92,
     "win": 114,
-    "lose": 89,
+    "lose": 90,
     "push": 12,
-    "win_rate": 53.6,
+    "win_rate": 53.3,
     "orphan_results": 0,
     "win_half": 25,
-    "lose_half": 41,
+    "lose_half": 42,
     "win_units": 126.5,
-    "lose_units": 109.5,
-    "total_units": 236.0
+    "lose_units": 111.0,
+    "total_units": 237.5
   },
   "matches": {
     "意甲|弗洛西诺内|都灵|home": {
@@ -9181,13 +9181,29 @@
       "handicap_main": 0.25,
       "odds": 2.2,
       "kickoff_time": "2026-12-30 03:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet": {
         "msg_id": "<tencent_C2AC9378B0927F323C20F552E3EC8308E608@qq.com>",
         "recv_time": "2026-12-30 03:31:47",
         "raw_line": "英超 | 托特纳姆热刺 vs 布莱顿 | 赔率 2.20 | 上半场 · 客队 | 盘口 +0.25"
       },
-      "result": null
+      "result": {
+        "msg_id": "<tencent_FF49CC1F27336023FFB878DEEB85C7CB0709@qq.com>",
+        "recv_time": "2026-12-30 06:55:09",
+        "raw_line": "2026-12-30 03:30:00 | 英超 | 托特纳姆热刺 vs 布莱顿 | 上半场 客队 +0.25 | 赔率 2.20 | 半 1-1 全 1-1 | 🔴🔴 输半 | -50.00",
+        "ht_score": [
+          1,
+          1
+        ],
+        "ft_score": [
+          1,
+          1
+        ],
+        "settle": "half_lose",
+        "settle_cn": "🟡输半",
+        "stake": 100.0,
+        "profit": -50.0
+      }
     },
     "英超|埃弗顿|曼彻斯特城|away": {
       "match_key": "英超|埃弗顿|曼彻斯特城|away",
@@ -9200,13 +9216,29 @@
       "handicap_main": 0.5,
       "odds": 2.04,
       "kickoff_time": "2026-12-30 04:15:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet": {
         "msg_id": "<tencent_7781E7B01E705C75B0C4FC60B21756F9CF05@qq.com>",
         "recv_time": "2026-12-30 04:16:49",
         "raw_line": "英超 | 埃弗顿 vs 曼彻斯特城 | 赔率 2.04 | 上半场 · 客队 | 盘口 +0.5"
       },
-      "result": null
+      "result": {
+        "msg_id": "<tencent_FF49CC1F27336023FFB878DEEB85C7CB0709@qq.com>",
+        "recv_time": "2026-12-30 06:55:09",
+        "raw_line": "2026-12-30 04:15:00 | 英超 | 埃弗顿 vs 曼彻斯特城 | 上半场 客队 +0.5 | 赔率 2.04 | 半 0-0 全 0-0 | ❌❌ 全输 | -100.00",
+        "ht_score": [
+          0,
+          0
+        ],
+        "ft_score": [
+          0,
+          0
+        ],
+        "settle": "lose",
+        "settle_cn": "❌输",
+        "stake": 100.0,
+        "profit": -100.0
+      }
     }
   },
   "result_emails": [
@@ -9822,6 +9854,16 @@
     {
       "msg_id": "<tencent_B5E6EF89E7AD7E6E7C7570D69C6F720EB605@qq.com>",
       "recv_time": "2026-12-28 13:00:06",
+      "period": null,
+      "settle_time": null,
+      "parsed_count": 2,
+      "accepted_count": 2,
+      "dropped_orphans": 0,
+      "kind": "daily_report"
+    },
+    {
+      "msg_id": "<tencent_FF49CC1F27336023FFB878DEEB85C7CB0709@qq.com>",
+      "recv_time": "2026-12-30 06:55:09",
       "period": null,
       "settle_time": null,
       "parsed_count": 2,

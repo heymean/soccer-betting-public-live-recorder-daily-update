@@ -12,7 +12,7 @@
       "handicap_main": 0.25,
       "odds": 2.2,
       "kickoff_estimated": "2026-12-30 03:30:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_C2AC9378B0927F323C20F552E3EC8308E608@qq.com>",
       "bet_recv_time": "2026-12-30 03:31:47",
       "raw_line": "英超 | 托特纳姆热刺 vs 布莱顿 | 赔率 2.20 | 上半场 · 客队 | 盘口 +0.25"
@@ -27,7 +27,7 @@
       "handicap_main": 0.5,
       "odds": 2.04,
       "kickoff_estimated": "2026-12-30 04:15:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_7781E7B01E705C75B0C4FC60B21756F9CF05@qq.com>",
       "bet_recv_time": "2026-12-30 04:16:49",
       "raw_line": "英超 | 埃弗顿 vs 曼彻斯特城 | 赔率 2.04 | 上半场 · 客队 | 盘口 +0.5"
