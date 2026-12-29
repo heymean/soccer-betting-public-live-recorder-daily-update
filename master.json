@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-28 10:35:17",
+    "last_update": "2026-12-30 01:05:15",
     "default_stake": null,
-    "total_bets": 281,
+    "total_bets": 282,
     "total_settled": 281,
     "total_stake": 28100.0,
     "total_profit": 410.0,
@@ -9169,6 +9169,25 @@
         "stake": 100.0,
         "profit": 102.0
       }
+    },
+    "英超|托特纳姆热刺|布莱顿|away": {
+      "match_key": "英超|托特纳姆热刺|布莱顿|away",
+      "match_date": "2026-12-30",
+      "league": "英超",
+      "home": "托特纳姆热刺",
+      "away": "布莱顿",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 2.2,
+      "kickoff_time": "2026-12-30 03:30:00",
+      "kickoff_source": "signal_estimated",
+      "bet": {
+        "msg_id": "<tencent_C2AC9378B0927F323C20F552E3EC8308E608@qq.com>",
+        "recv_time": "2026-12-30 03:31:47",
+        "raw_line": "英超 | 托特纳姆热刺 vs 布莱顿 | 赔率 2.20 | 上半场 · 客队 | 盘口 +0.25"
+      },
+      "result": null
     }
   },
   "result_emails": [
