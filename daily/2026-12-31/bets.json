@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "count": 3,
+  "count": 4,
   "signals": [
     {
       "match_key": "英超|考文垂|布伦特福德|home",
@@ -46,6 +46,21 @@
       "bet_msg_id": "<tencent_91C3264360B3FE76787AEA93C6930777CD09@qq.com>",
       "bet_recv_time": "2026-12-31 03:32:08",
       "raw_line": "英超 | 纽卡斯尔联 vs 诺丁汉森林 | 赔率 2.07 | 上半场 · 主队 | 盘口 -0.25"
+    },
+    {
+      "match_key": "英超|伊普斯维奇|切尔西|away",
+      "league": "英超",
+      "home": "伊普斯维奇",
+      "away": "切尔西",
+      "direction": "away",
+      "direction_cn": "上半场·客队",
+      "handicap_main": 0.25,
+      "odds": 1.86,
+      "kickoff_estimated": "2026-12-31 04:15:00",
+      "kickoff_source": "signal_estimated",
+      "bet_msg_id": "<tencent_53056013FE2A78F6EBBDC69F0607CD932609@qq.com>",
+      "bet_recv_time": "2026-12-31 04:16:49",
+      "raw_line": "英超 | 伊普斯维奇 vs 切尔西 | 赔率 1.86 | 上半场 · 客队 | 盘口 +0.25"
     }
   ]
 }
