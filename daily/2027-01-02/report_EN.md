@@ -4,10 +4,10 @@
 
 ## Summary
 
-- Bets: **1** | Settled: **0**
-- Win **0** matches / **0.0** units | Lose **0** matches / **0.0** units | Push 0 matches
-- Win rate **0.0%** (win units 0.0 / total units 0.0)
-- Total stake **0.00** | P/L **+0.00** | ROI **+0.00%**
+- Bets: **1** | Settled: **1**
+- Win **1** matches / **1.0** units | Lose **0** matches / **0.0** units | Push 0 matches
+- Win rate **100.0%** (win units 1.0 / total units 1.0)
+- Total stake **100.00** | P/L **+95.00** | ROI **+95.00%**
 
 > Units: win/lose = 1 unit, half-win/half-lose = 0.5 unit. Win rate = win units / total units, push excluded.
 
@@ -15,7 +15,7 @@
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-02 04:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场·主队 -0.25 | 1.95 | - | - | Not settled | - |
+| 2027-01-02 04:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场·主队 -0.25 | 1.95 | 3-0 | 3-1 | ✅ Win | +95.00 |
 
 ---
 

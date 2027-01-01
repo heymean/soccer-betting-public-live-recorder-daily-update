@@ -12,7 +12,7 @@
       "handicap_main": -0.25,
       "odds": 1.95,
       "kickoff_estimated": "2027-01-02 04:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet_msg_id": "<tencent_8BEB3DC61507BDCC7727C5609BFE3A785009@qq.com>",
       "bet_recv_time": "2027-01-02 04:01:49",
       "raw_line": "英超 | 利兹联 vs 埃弗顿 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"

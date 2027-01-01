@@ -6,24 +6,24 @@ A soccer-loving developer investing with data. This repo is my public record of
 daily betting signals and settled results — every match traceable to its source email,
 every update immutable through Git history.
 
-> Last update: **2027-01-02 01:35:14**
+> Last update: **2027-01-02 04:35:14**
 
 ## 📊 Cumulative Stats
 
 | Metric | Value |
 |---|---|
 | Total bets | 288 |
-| Settled | 287 |
-| Win matches (win + half win) | 142 |
+| Settled | 288 |
+| Win matches (win + half win) | 143 |
 | Lose matches (lose + half lose) | 133 |
 | Push matches | 12 |
 | Lose units | 112.0 |
-| Win units | 129.0 |
-| Total units (win + lose) | 241.0 |
-| Win rate (win units / total units) | 53.5% |
-| Total stake | 28700.00 |
-| Total P/L | +388.00 |
-| ROI | +1.35% |
+| Win units | 130.0 |
+| Total units (win + lose) | 242.0 |
+| Win rate (win units / total units) | 53.7% |
+| Total stake | 28800.00 |
+| Total P/L | +483.00 |
+| ROI | +1.68% |
 
 > Matches vs Units: win/lose = 1 unit, **half-win/half-lose = 0.5 unit**, push = 0 unit (stake refunded)
 
@@ -33,7 +33,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | Win/Total Units | Win rate | P/L | ROI | Details |
 |---|---|---|---|---|---|---|---|
-| 2027-01-02 | 1 | 0 | 0.0 / 0.0 | 0.0% | +0.00 | +0.00% | [EN](daily/2027-01-02/report_EN.md) · [中文](daily/2027-01-02/report.md) |
+| 2027-01-02 | 1 | 1 | 1.0 / 1.0 | 100.0% | +95.00 | +95.00% | [EN](daily/2027-01-02/report_EN.md) · [中文](daily/2027-01-02/report.md) |
 | 2026-12-31 | 4 | 4 | 2.5 / 3.5 | 71.4% | +128.00 | +32.00% | [EN](daily/2026-12-31/report_EN.md) · [中文](daily/2026-12-31/report.md) |
 | 2026-12-30 | 2 | 2 | 0.0 / 1.5 | 0.0% | -150.00 | -75.00% | [EN](daily/2026-12-30/report_EN.md) · [中文](daily/2026-12-30/report.md) |
 | 2026-12-27 | 3 | 3 | 3.0 / 3.0 | 100.0% | +305.00 | +101.67% | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |
@@ -68,7 +68,7 @@ every update immutable through Git history.
 
 | Kickoff | League | Match | Side/Handicap | Odds | HT | FT | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-02 04:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场·主队 -0.25 | 1.95 | - | - | Not settled | - |
+| 2027-01-02 04:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场·主队 -0.25 | 1.95 | 3-0 | 3-1 | ✅ Win | +95.00 |
 | 2026-12-31 04:15 | 英超 | 伊普斯维奇 vs 切尔西 | 上半场·客队 +0.25 | 1.86 | 0-1 | 0-4 | ✅ Win | +86.00 |
 | 2026-12-31 03:30 | 英超 | 考文垂 vs 布伦特福德 | 上半场·主队 +0.25 | 1.95 | 1-2 | 1-3 | ❌ Lose | -100.00 |
 | 2026-12-31 03:30 | 英超 | 水晶宫 vs 伯恩茅斯 | 上半场·主队 +0.25 | 1.70 | 0-0 | 0-2 | 🟢 Half Win | +35.00 |
@@ -103,7 +103,7 @@ every update immutable through Git history.
 
 | Date | Bets | Settled | P/L | Details |
 |---|---|---|---|---|
-| 2027-01-02 | 1 | 0 | +0.00 | [EN](daily/2027-01-02/report_EN.md) · [中文](daily/2027-01-02/report.md) |
+| 2027-01-02 | 1 | 1 | +95.00 | [EN](daily/2027-01-02/report_EN.md) · [中文](daily/2027-01-02/report.md) |
 | 2026-12-31 | 4 | 4 | +128.00 | [EN](daily/2026-12-31/report_EN.md) · [中文](daily/2026-12-31/report.md) |
 | 2026-12-30 | 2 | 2 | -150.00 | [EN](daily/2026-12-30/report_EN.md) · [中文](daily/2026-12-30/report.md) |
 | 2026-12-27 | 3 | 3 | +305.00 | [EN](daily/2026-12-27/report_EN.md) · [中文](daily/2026-12-27/report.md) |

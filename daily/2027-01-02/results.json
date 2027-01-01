@@ -1,5 +1,26 @@
 {
   "date": "2027-01-02",
-  "count": 0,
-  "results": []
+  "count": 1,
+  "results": [
+    {
+      "match_key": "英超|利兹联|埃弗顿|home",
+      "kickoff": "2027-01-02 04:00:00",
+      "league": "英超",
+      "home": "利兹联",
+      "away": "埃弗顿",
+      "direction": "home",
+      "direction_cn": "上半场·主队",
+      "handicap_main": -0.25,
+      "odds": 1.95,
+      "ht_score": "3-0",
+      "ft_score": "3-1",
+      "settle": "win",
+      "settle_cn": "✅赢",
+      "stake": 100.0,
+      "profit": 95.0,
+      "result_msg_id": "<tencent_B073F20B16E44F9AA7A35E687C7DD0DADC05@qq.com>",
+      "result_recv_time": "2027-01-02 06:55:08",
+      "raw_line": "2027-01-02 04:00:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场 主队 -0.25 | 赔率 1.95 | 半 3-0 全 3-1 | ✅✅ 全赢 | +95.00"
+    }
+  ]
 }

@@ -1,22 +1,22 @@
 {
   "meta": {
-    "last_update": "2027-01-02 01:35:14",
+    "last_update": "2027-01-02 04:35:14",
     "default_stake": null,
     "total_bets": 288,
-    "total_settled": 287,
-    "total_stake": 28700.0,
-    "total_profit": 388.0,
-    "roi": 1.35,
-    "win": 116,
+    "total_settled": 288,
+    "total_stake": 28800.0,
+    "total_profit": 483.0,
+    "roi": 1.68,
+    "win": 117,
     "lose": 91,
     "push": 12,
-    "win_rate": 53.5,
+    "win_rate": 53.7,
     "orphan_results": 0,
     "win_half": 26,
     "lose_half": 42,
-    "win_units": 129.0,
+    "win_units": 130.0,
     "lose_units": 112.0,
-    "total_units": 241.0
+    "total_units": 242.0
   },
   "matches": {
     "意甲|弗洛西诺内|都灵|home": {
@@ -9391,13 +9391,29 @@
       "handicap_main": -0.25,
       "odds": 1.95,
       "kickoff_time": "2027-01-02 04:00:00",
-      "kickoff_source": "signal_estimated",
+      "kickoff_source": "result",
       "bet": {
         "msg_id": "<tencent_8BEB3DC61507BDCC7727C5609BFE3A785009@qq.com>",
         "recv_time": "2027-01-02 04:01:49",
         "raw_line": "英超 | 利兹联 vs 埃弗顿 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"
       },
-      "result": null
+      "result": {
+        "msg_id": "<tencent_B073F20B16E44F9AA7A35E687C7DD0DADC05@qq.com>",
+        "recv_time": "2027-01-02 06:55:08",
+        "raw_line": "2027-01-02 04:00:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场 主队 -0.25 | 赔率 1.95 | 半 3-0 全 3-1 | ✅✅ 全赢 | +95.00",
+        "ht_score": [
+          3,
+          0
+        ],
+        "ft_score": [
+          3,
+          1
+        ],
+        "settle": "win",
+        "settle_cn": "✅赢",
+        "stake": 100.0,
+        "profit": 95.0
+      }
     }
   },
   "result_emails": [
@@ -10057,6 +10073,16 @@
       "settle_time": null,
       "parsed_count": 4,
       "accepted_count": 4,
+      "dropped_orphans": 0,
+      "kind": "daily_report"
+    },
+    {
+      "msg_id": "<tencent_B073F20B16E44F9AA7A35E687C7DD0DADC05@qq.com>",
+      "recv_time": "2027-01-02 06:55:08",
+      "period": null,
+      "settle_time": null,
+      "parsed_count": 1,
+      "accepted_count": 1,
       "dropped_orphans": 0,
       "kind": "daily_report"
     }
