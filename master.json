@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_update": "2027-01-02 04:35:14",
+    "last_update": "2027-01-02 10:35:35",
     "default_stake": null,
     "total_bets": 288,
     "total_settled": 288,
@@ -9398,8 +9398,8 @@
         "raw_line": "英超 | 利兹联 vs 埃弗顿 | 赔率 1.95 | 上半场 · 主队 | 盘口 -0.25"
       },
       "result": {
-        "msg_id": "<tencent_B073F20B16E44F9AA7A35E687C7DD0DADC05@qq.com>",
-        "recv_time": "2027-01-02 06:55:08",
+        "msg_id": "<tencent_EB3E771C6CD0C7DC68721596E46F9F87AB05@qq.com>",
+        "recv_time": "2027-01-02 13:00:06",
         "raw_line": "2027-01-02 04:00:00 | 英超 | 利兹联 vs 埃弗顿 | 上半场 主队 -0.25 | 赔率 1.95 | 半 3-0 全 3-1 | ✅✅ 全赢 | +95.00",
         "ht_score": [
           3,
@@ -10079,6 +10079,16 @@
     {
       "msg_id": "<tencent_B073F20B16E44F9AA7A35E687C7DD0DADC05@qq.com>",
       "recv_time": "2027-01-02 06:55:08",
+      "period": null,
+      "settle_time": null,
+      "parsed_count": 1,
+      "accepted_count": 1,
+      "dropped_orphans": 0,
+      "kind": "daily_report"
+    },
+    {
+      "msg_id": "<tencent_EB3E771C6CD0C7DC68721596E46F9F87AB05@qq.com>",
+      "recv_time": "2027-01-02 13:00:06",
       "period": null,
       "settle_time": null,
       "parsed_count": 1,
